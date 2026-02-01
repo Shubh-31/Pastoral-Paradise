@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Farm House Booking Platform
 
-## Getting Started
+This project is a farm house booking web application developed to enable users to discover, reserve, and manage farm house bookings with a smooth and intuitive experience.  
+The platform supports role-based access for guests, users, and farm house owners, with end-to-end booking and email notification workflows.
 
-First, run the development server:
+---
+
+## 🚀 Tech Stack
+
+- **Framework:** Next.js
+- **Language:** JavaScript
+- **Styling:** Tailwind CSS
+- **Architecture:** Component-Based Architecture
+
+---
+
+## 🧩 Architecture
+
+- Component-based architecture for reusability and scalability
+- Separation of concerns between UI components, business logic, and data handling
+- Modular structure for easy maintenance and feature expansion
+
+---
+
+## 🔐 Authentication & Roles
+
+The platform supports **role-based access**:
+
+- **Guest User**
+  - Browse farm houses
+  - Select dates and make reservations without login
+  - Receive booking confirmation details via email
+
+- **Registered User**
+  - Create and manage a user profile
+  - View previous bookings
+  - Repeat bookings easily
+  - Receive booking updates via email
+
+- **Farm House Owner**
+  - Receive reservation requests
+  - Confirm or deny bookings
+  - Manage reservations related to their farm house
+
+---
+
+## 🔄 Booking Flow
+
+1. User selects a farm house of choice
+2. User selects preferred booking dates
+3. Reservation is created for the selected dates
+4. User enters personal details (login not mandatory)
+5. Booking details are sent to the user via email
+6. Farm house owner receives reservation details
+7. Owner can **confirm or deny** the reservation
+8. Any update in reservation status is communicated to the user via email
+
+---
+
+## 📧 Email Notifications
+
+- Booking details sent to users after reservation
+- Reservation status updates (confirmed / denied) sent via email
+- Owner receives reservation requests instantly
+
+---
+
+## ✨ Features
+
+- Role-based login and access control
+- Guest booking without mandatory authentication
+- User profile with booking history
+- Farm house owner reservation management
+- Responsive UI built with Tailwind CSS
+- Clean and maintainable codebase
+
+---
+
+## 🛠 Deployment
+
+- Production-ready configuration
+- Can be deployed on modern hosting platforms
+- Environment variables and sensitive configurations managed securely
+
+---
+
+## 📁 Project Setup (Local Development)
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
